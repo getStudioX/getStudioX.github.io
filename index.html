@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudioX: make music, fast</title>
+<meta name="description" content="StudioX is a free, simple music maker for Windows. Make beats, songs and soundtracks with a piano roll, drums, mixer and one-click export.">
+<link rel="icon" href="icon.svg">
+<style>
+  :root { --bg:#0e0f14; --panel:#16181f; --line:#262a35; --text:#e8e9f0; --dim:#9aa0b0; --accent:#ff3b5c; --accent2:#7c5cff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 "Segoe UI", system-ui, sans-serif; }
+  a { color:inherit; }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 24px; }
+  nav { display:flex; align-items:center; gap:12px; padding:20px 0; }
+  nav img { width:36px; height:36px; }
+  nav b { font-size:20px; }
+  nav .sp { flex:1; }
+  nav a.link { color:var(--dim); text-decoration:none; margin-left:20px; }
+  nav a.link:hover { color:var(--text); }
+  .hero { text-align:center; padding:56px 0 40px; }
+  .hero h1 { font-size:clamp(36px,6vw,60px); line-height:1.1; margin:0 0 16px; letter-spacing:-0.02em; }
+  .hero h1 span { background:linear-gradient(90deg,var(--accent),var(--accent2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .hero p { color:var(--dim); font-size:19px; max-width:620px; margin:0 auto 32px; }
+  .btn { display:inline-flex; align-items:center; gap:10px; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; font-size:18px; padding:14px 28px; border-radius:10px; transition:transform .15s, box-shadow .15s; }
+  .btn:hover { transform:translateY(-2px); box-shadow:0 8px 24px rgba(255,59,92,.35); }
+  .btn:focus-visible { outline:2px solid #fff; outline-offset:3px; }
+  .small { color:var(--dim); font-size:14px; margin-top:12px; }
+  .shot { margin:48px auto 0; border:1px solid var(--line); border-radius:12px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,.5); }
+  .shot img { display:block; width:100%; height:auto; }
+  h2 { font-size:30px; text-align:center; margin:88px 0 32px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:22px; }
+  .card h3 { margin:0 0 6px; font-size:17px; }
+  .card p { margin:0; color:var(--dim); font-size:15px; }
+  .card .ic { font-size:26px; margin-bottom:8px; }
+  .steps { counter-reset:s; display:grid; gap:14px; max-width:680px; margin:0 auto; padding:0; list-style:none; }
+  .steps li { counter-increment:s; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px 20px 16px 64px; position:relative; }
+  .steps li::before { content:counter(s); position:absolute; left:20px; top:14px; width:30px; height:30px; border-radius:50%; background:var(--accent2); display:grid; place-items:center; font-weight:700; }
+  .steps code { background:#0b0c10; padding:2px 6px; border-radius:5px; font-size:14px; }
+  .two { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:16px; margin-top:16px; }
+  .two img { width:100%; border-radius:10px; border:1px solid var(--line); display:block; }
+  .cta { text-align:center; margin:88px 0 0; padding:48px 24px; background:var(--panel); border:1px solid var(--line); border-radius:16px; }
+  .cta h2 { margin:0 0 12px; }
+  .cta p { color:var(--dim); margin:0 0 24px; }
+  footer { color:var(--dim); font-size:14px; text-align:center; padding:48px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <img src="icon.svg" alt="">
+    <b>StudioX</b>
+    <span class="sp"></span>
+    <a class="link" href="#features">Features</a>
+    <a class="link" href="#install">Install</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Make <span>music</span>, fast.</h1>
+    <p>StudioX is a free, simple music maker for Windows. Drums, piano roll, mixer and effects, easy enough for beginners. Make beats, songs, soundtracks or music for your games.</p>
+    <a class="btn" href="https://github.com/getStudioX/getStudioX.github.io/releases/latest/download/StudioX-Setup.exe">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+      Download for Windows
+    </a>
+    <div class="small">Version 0.1.0 · Windows 10 / 11 · 64-bit · free</div>
+    <div class="shot"><img src="piano-roll.png" alt="The StudioX piano roll with a melody"></div>
+  </section>
+
+  <h2 id="features">Everything you need, nothing confusing</h2>
+  <div class="grid">
+    <div class="card"><div class="ic">🎹</div><h3>Piano roll</h3><p>Draw notes or play them on your computer keyboard. Chord buttons and scale lock so it always sounds right.</p></div>
+    <div class="card"><div class="ic">🥁</div><h3>Drums & channel rack</h3><p>Click steps to make beats. Kicks, snares, hats and more built in.</p></div>
+    <div class="card"><div class="ic">🎛️</div><h3>Mixer & effects</h3><p>Reverb, delay, chorus, filter, EQ, compressor and a master meter that warns you before it gets too loud.</p></div>
+    <div class="card"><div class="ic">🎬</div><h3>Playlist</h3><p>Arrange your song, drop in your own MP3 / WAV loops and split instruments onto their own tracks.</p></div>
+    <div class="card"><div class="ic">📤</div><h3>Export anywhere</h3><p>Export WAV, MP3 or OGG for YouTube, videos, friends or games like Roblox. Loops that repeat without a click.</p></div>
+    <div class="card"><div class="ic">💾</div><h3>Never lose a song</h3><p>Autosave, undo for everything, and it asks before closing with unsaved changes.</p></div>
+  </div>
+
+  <div class="two">
+    <img src="channel-rack.png" alt="The StudioX channel rack with a drum pattern">
+    <img src="piano-roll.png" alt="Writing a melody in the StudioX piano roll">
+  </div>
+
+  <h2 id="install">How to install</h2>
+  <ol class="steps">
+    <li>Click <b>Download for Windows</b> above to get <code>StudioX-Setup.exe</code>.</li>
+    <li>Open it. If Windows SmartScreen shows "Windows protected your PC", click <b>More info</b> → <b>Run anyway</b>. This happens because StudioX is new and not signed yet.</li>
+    <li>Pick where to install it (or keep the default) and click <b>Install</b>.</li>
+    <li>Open StudioX from the desktop or Start menu. Your songs save to <code>Documents\StudioX Files\Projects</code>, exports go to <code>Documents\StudioX Files\Exports</code>.</li>
+  </ol>
+
+  <div class="cta">
+    <h2>Start making music</h2>
+    <p>Free. No account. Opens in seconds.</p>
+    <a class="btn" href="https://github.com/getStudioX/getStudioX.github.io/releases/latest/download/StudioX-Setup.exe">Download StudioX</a>
+  </div>
+
+  <footer>StudioX · make music, fast</footer>
+</div>
+</body>
+</html>

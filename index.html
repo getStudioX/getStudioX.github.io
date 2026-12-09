@@ -28,6 +28,7 @@
   .small { color:var(--dim); font-size:14px; margin-top:12px; }
   .shot { margin:48px auto 0; border:1px solid var(--line); border-radius:12px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,.5); }
   .shot img { display:block; width:100%; height:auto; }
+  .shot video { display:block; width:100%; height:auto; aspect-ratio:16/9; background:#0e0f14; }
   h2 { font-size:30px; text-align:center; margin:88px 0 32px; }
   .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
   .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:22px; }
@@ -64,7 +65,7 @@
       Download for Windows
     </a>
     <div class="small">Version 0.1.0 · Windows 10 / 11 · 64-bit · free</div>
-    <div class="shot"><img src="piano-roll.png" alt="The StudioX piano roll with a melody"></div>
+    <div class="shot"><video src="trailer.mp4" poster="trailer-poster.jpg" controls playsinline preload="metadata" aria-label="StudioX trailer"></video></div>
   </section>
 
   <h2 id="features">Everything you need, nothing confusing</h2>
